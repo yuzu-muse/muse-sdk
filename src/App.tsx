@@ -105,7 +105,7 @@ const tiers: { icon: LucideIcon; title: string; detail: string }[] = [
     icon: Server,
     title: "Tier 3: a Bun backend on localhost",
     detail:
-      "Sometimes a space needs a filesystem or a long-lived process. The SDK cannot provide either. Thin actions then proxy to a supervised Bun service. That service binds to 127.0.0.1 only. The phone never talks to that service directly. Pi WebUI, Memory, Agent Insights, and Skills all work this way. Limits below describes the pattern.",
+      "Sometimes a space needs a filesystem or a long-lived process. The SDK cannot provide either. Thin actions then proxy to a supervised Bun service. That service binds to 127.0.0.1 only. The phone never talks to that service directly. Pi WebUI, Memory, Agent Insights, and Skills all work this way. The Limits section below describes this pattern.",
   },
 ];
 
