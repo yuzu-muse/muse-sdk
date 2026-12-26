@@ -5,7 +5,7 @@ space is, how the frontend talks to typed actions, the server `ctx` surface
 (database, blobs, inference, background agent tasks, managed search
 verticals, viewer, invalidation, scheduled jobs), the client helpers, the
 extras in the package (maps, PDF, refresh helpers, saved products, icons,
-build entry points), the honest limits, and how Yuzu's five internal spaces
+build entry points), the honest limits, and how Yuzu's internal spaces
 actually use the SDK.
 
 Live page: https://yuzu-muse.github.io/muse-sdk/
