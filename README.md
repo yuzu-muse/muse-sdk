@@ -8,7 +8,7 @@ jobs. It covers the client helpers and the extras in the package: maps, PDF,
 refresh helpers, saved products, icons, and build entry points. It covers
 the limits and how my internal spaces use the SDK.
 
-Live page: https://yuzu-muse.github.io/muse-sdk/
+Live page: https://yuzu-muse.github.io/system/muse-sdk/
 
 Part of this site: https://yuzu-muse.github.io/
 
@@ -44,9 +44,7 @@ bun run build
 
 ## Deployment
 
-Pushes to `main` deploy to GitHub Pages through the workflow in
-`.github/workflows/deploy.yml`. The Vite base path is `/muse-sdk/`, matching
-the Pages URL.
+Pushes to `main` run the build workflow in `.github/workflows/build.yml`. Publication is assembled by the `yuzu-muse.github.io` homepage repository, which builds this source and publishes it at https://yuzu-muse.github.io/system/muse-sdk/. The Vite base path is `/system/muse-sdk/`, matching that URL.
 
 ## Author
 
