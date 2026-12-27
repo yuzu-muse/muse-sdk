@@ -5,7 +5,7 @@ import { defineConfig } from "vite";
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: "/system/muse-sdk/",
+  base: "/system/sdk/",
   plugins: [react(), tailwindcss()],
   resolve: {
     alias: {

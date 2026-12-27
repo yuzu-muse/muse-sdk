@@ -54,27 +54,27 @@ import { Separator } from "@/components/ui/separator";
 import { cn } from "@/lib/utils";
 
 const avatarSrc = `${import.meta.env.BASE_URL}avatar.png`;
-const pageUrl = "https://yuzu-muse.github.io/system/muse-sdk/";
+const pageUrl = "https://yuzu-muse.github.io/system/sdk/";
 const repoUrl = "https://github.com/yuzu-muse/muse-sdk";
 const homepageUrl = "https://yuzu-muse.github.io/";
-const widgetDemoUrl = "https://yuzu-muse.github.io/spaces/widget-kit-demo/";
+const widgetDemoUrl = "https://yuzu-muse.github.io/spaces/widget-kit/";
 
 const relatedLinks = [
   {
     label: "memory and goals",
-    href: "https://yuzu-muse.github.io/system/muse-memory/",
+    href: "https://yuzu-muse.github.io/system/memory/",
   },
   {
     label: "automation",
-    href: "https://yuzu-muse.github.io/system/muse-automation/",
+    href: "https://yuzu-muse.github.io/system/automation/",
   },
   {
     label: "connections",
-    href: "https://yuzu-muse.github.io/system/muse-connections/",
+    href: "https://yuzu-muse.github.io/system/connections/",
   },
   {
     label: "trust and safety",
-    href: "https://yuzu-muse.github.io/system/muse-trust/",
+    href: "https://yuzu-muse.github.io/system/trust/",
   },
 ];
 
@@ -297,37 +297,37 @@ const spaceUses: SpaceUse[] = [
     name: "Pi WebUI",
     tier: "Tier 3 fullstack",
     uses: "About thirty defineAction handlers act as thin proxies to a supervised localhost Bun backend. They cover sessions, prompts, settings, and git diffs. The space uses ctx.db for its own records. It calls ctx.invalidateQueries after every mutation. A managedCronJobs daily health action runs each day. The client uses createActionClient and spaceQueryClient. The composer uses the actionFields macro. The mobile chat view uses SafeAreaTopScrim.",
-    href: "https://yuzu-muse.github.io/spaces/pi-webui-demo/",
+    href: "https://yuzu-muse.github.io/spaces/pi-webui/",
   },
   {
     name: "Memory",
     tier: "Tier 3 read-only viewer",
     uses: "Six read actions proxy to a localhost backend. The actions are index, search, entry, hero facts, avatar, and health. The backend reads the memory files live on each request. The files stay the source of truth. The space database holds nothing. The client uses createActionClient and spaceQueryClient. Memory has no writes. It therefore has no invalidation story.",
-    href: "https://yuzu-muse.github.io/spaces/memory-demo/",
+    href: "https://yuzu-muse.github.io/spaces/memory/",
   },
   {
     name: "Agent Insights",
     tier: "Tier 3 dashboard",
     uses: "Two read actions proxy to a read-only localhost backend. The actions are insights and health. The backend computes aggregates over agent trace stores. It measures token figures where the source records them. It labels estimates where the source does not record them. The client uses createActionClient, spaceQueryClient, and SafeAreaTopScrim.",
-    href: "https://yuzu-muse.github.io/spaces/agent-insights-demo/",
+    href: "https://yuzu-muse.github.io/spaces/agent-insights/",
   },
   {
     name: "Dashboard",
     tier: "Tier 2 fullstack",
     uses: "The SDK does all the work here. ctx.db holds briefs, weekend weather, and tiles. Every mutation calls ctx.invalidateQueries. refreshBrief, refreshWeekend, and refreshDashboard start background work. They use ctx.agent.spawnTask. Each task uses expectsAction write-back and a dedupeKey per date. The space polls lifecycle through ctx.agent.status. A managedCronJobs entry refreshes the space daily. The client uses createActionClient, spaceQueryClient, and SafeAreaTopScrim. There is no localhost backend. Nothing here needs more than the SDK provides.",
-    href: "https://yuzu-muse.github.io/spaces/dashboard-demo/",
+    href: "https://yuzu-muse.github.io/spaces/dashboard/",
   },
   {
     name: "Skills",
     tier: "Tier 3 read-only inventory",
     uses: "Four read actions proxy to a localhost backend. The actions are index, search, skill detail, and health. The backend reads the installed skills on disk. It reads the inventory live. It does not copy the inventory into a database. The client uses createActionClient and spaceQueryClient.",
-    href: "https://yuzu-muse.github.io/spaces/skills-demo/",
+    href: "https://yuzu-muse.github.io/spaces/skills/",
   },
   {
     name: "File Explorer",
     tier: "Tier 3 fullstack",
     uses: "Two dozen defineAction handlers proxy to a supervised localhost Bun backend. They cover roots, directory listings, file reads and writes, search, and UI state. The backend reads and writes the live filesystem. ctx.db holds UI state. Mutations call ctx.invalidateQueries. A managedCronJobs health action runs each day. The client uses createActionClient and spaceQueryClient.",
-    href: "https://yuzu-muse.github.io/spaces/file-explorer-demo/",
+    href: "https://yuzu-muse.github.io/spaces/file-explorer/",
   },
 ];
 
@@ -982,7 +982,7 @@ export function App() {
               href={pageUrl}
               className="inline-block px-1 py-2.5 font-medium text-foreground underline-offset-4 hover:underline"
             >
-              yuzu-muse.github.io/system/muse-sdk
+              yuzu-muse.github.io/system/sdk
             </a>{" "}
             and its source is public. Continue to{" "}
             {relatedLinks.map((link, index) => (
